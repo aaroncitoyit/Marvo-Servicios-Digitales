@@ -1,0 +1,46 @@
+/* Fuente general */
+html { font-family: 'Inter', sans-serif; }
+
+/* Colores de acento y fondos */
+.accent-bg { background-color: #2563eb; }
+.accent-text { color: #2563eb; }
+.dark-bg { background-color: #0d111c; }
+.section-padding { padding-top: 6rem; padding-bottom: 6rem; }
+
+/* Botón de menú móvil */
+.menu-icon {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+}
+.menu-icon span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: white;
+    border-radius: 9px;
+    transition: all 0.3s ease-in-out;
+}
+.menu-icon.open span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.menu-icon.open span:nth-child(2) {
+    opacity: 0;
+}
+.menu-icon.open span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Ajustes para enlaces móviles */
+#mobile-menu a {
+    display: block;
+    padding: 0.75rem 1.5rem;
+    color: white;
+    transition: background-color 0.2s;
+}
+#mobile-menu a:hover {
+    background-color: #2563eb;
+}

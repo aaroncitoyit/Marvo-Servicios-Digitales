@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvo Studio | Agencia Digital</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- AOS (Animate On Scroll) CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-bg text-gray-100">
+    <!-- Navbar -->
+    <header id="header" class="sticky top-0 z-50 bg-black/80 backdrop-blur-sm shadow-xl transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#inicio" class="text-2xl font-extrabold text-white">Marvo <span class="accent-text">Studio</span></a>
+
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" class="hover:text-blue-500">Inicio</a>
+                <a href="#servicios" class="hover:text-blue-500">Servicios</a>
+                <a href="#portafolio" class="hover:text-blue-500">Portafolio</a>
+                <a href="#testimonios" class="hover:text-blue-500">Testimonios</a>
+                <a href="#contacto" class="hover:text-blue-500">Contacto</a>
+            </nav>
+
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="menu-icon" aria-label="Abrir menú">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <nav id="mobile-menu" class="md:hidden hidden bg-black/90 pb-4">
+            <a href="#inicio" onclick="closeMenu()">Inicio</a>
+            <a href="#servicios" onclick="closeMenu()">Servicios</a>
+            <a href="#portafolio" onclick="closeMenu()">Portafolio</a>
+            <a href="#testimonios" onclick="closeMenu()">Testimonios</a>
+            <a href="#contacto" onclick="closeMenu()">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <!-- Sección 1: Inicio (Hero) -->
+        <section id="inicio" class="section-padding min-h-screen flex items-center justify-center pt-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p data-aos="fade-up" class="text-lg font-medium accent-text mb-4">Agencia Digital de Alto Impacto</p>
+                <h1 data-aos="fade-up" data-aos-delay="100" class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight mb-6 leading-tight">
+                    Creamos experiencias digitales <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-700">que cautivan</span>.
+                </h1>
+                <p data-aos="fade-up" data-aos-delay="200" class="max-w-3xl mx-auto text-xl text-gray-400 mb-10">
+                    Nova Studio: Tu socio estratégico en diseño de interfaces de usuario (UI/UX) y desarrollo web y móvil moderno.
+                </p>
+                <div data-aos="fade-up" data-aos-delay="300" class="space-x-4">
+                    <a href="#portafolio" class="inline-block px-8 py-3 bg-blue-600 text-white font-semibold text-lg rounded-full shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                        Ver Portafolio
+                    </a>
+                    <a href="#contacto" class="inline-block px-8 py-3 border border-gray-600 text-gray-300 font-semibold text-lg rounded-full hover:bg-gray-800 transition duration-300 transform hover:scale-105">
+                        Iniciar Proyecto
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Servicios -->
+        <section id="servicios" class="section-padding bg-[#1a202c]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 data-aos="fade-right" class="text-4xl md:text-5xl font-bold text-center mb-4">Nuestros Servicios Estratégicos</h2>
+                <p data-aos="fade-right" data-aos-delay="100" class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    Transformamos ideas ambiciosas en soluciones digitales de alto rendimiento.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Servicio 1: Diseño Web UI/UX -->
+                    <div data-aos="zoom-in" class="bg-[#0d111c] p-8 rounded-xl shadow-2xl border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <div class="accent-text text-4xl mb-4">🎨</div>
+                        <h3 class="text-2xl font-bold mb-3">Diseño Web UI/UX</h3>
+                        <p class="text-gray-400">Creación de interfaces intuitivas y estéticas que garantizan la mejor experiencia de usuario.</p>
+                    </div>
+
+                    <!-- Servicio 2: Desarrollo Frontend -->
+                    <div data-aos="zoom-in" data-aos-delay="100" class="bg-[#0d111c] p-8 rounded-xl shadow-2xl border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <div class="accent-text text-4xl mb-4">💻</div>
+                        <h3 class="text-2xl font-bold mb-3">Desarrollo Frontend</h3>
+                        <p class="text-gray-400">Implementación de sitios web con HTML, Tailwind CSS y React para máxima velocidad y modernidad.</p>
+                    </div>
+
+                    <!-- Servicio 3: Estrategia Digital -->
+                    <div data-aos="zoom-in" data-aos-delay="200" class="bg-[#0d111c] p-8 rounded-xl shadow-2xl border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <div class="accent-text text-4xl mb-4">📈</div>
+                        <h3 class="text-2xl font-bold mb-3">Estrategia Digital</h3>
+                        <p class="text-gray-400">Planificación y ejecución de campañas SEO y SEM para aumentar tu visibilidad y conversiones.</p>
+                    </div>
+
+                    <!-- Servicio 4: Desarrollo Backend -->
+                    <div data-aos="zoom-in" data-aos-delay="300" class="bg-[#0d111c] p-8 rounded-xl shadow-2xl border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <div class="accent-text text-4xl mb-4">⚙️</div>
+                        <h3 class="text-2xl font-bold mb-3">Desarrollo Backend</h3>
+                        <p class="text-gray-400">Sistemas robustos y escalables con Node.js, Python o Laravel para gestionar tus datos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Portafolio -->
+        <section id="portafolio" class="section-padding">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 data-aos="fade-up" class="text-4xl md:text-5xl font-bold text-center mb-4">Proyectos Destacados</h2>
+                <p data-aos="fade-up" data-aos-delay="100" class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    Una muestra de nuestro enfoque en el detalle, el rendimiento y la estética moderna.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Proyecto 1 -->
+                    <div data-aos="fade-up" class="rounded-xl overflow-hidden shadow-2xl bg-[#1a202c] group cursor-pointer border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <img src="https://placehold.co/600x400/1e293b/ffffff?text=E-commerce+Moderno" alt="Proyecto E-commerce Moderno" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">E-commerce de Ropa Urbana</h3>
+                            <p class="text-sm accent-text mb-3">Diseño UI/UX, Desarrollo React</p>
+                            <p class="text-gray-400">Plataforma de venta enfocada en la velocidad de carga y la experiencia visual inmersiva.</p>
+                        </div>
+                    </div>
+                    <!-- Proyecto 2 -->
+                    <div data-aos="fade-up" data-aos-delay="150" class="rounded-xl overflow-hidden shadow-2xl bg-[#1a202c] group cursor-pointer border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <img src="https://placehold.co/600x400/0f172a/ffffff?text=App+SaaS+Financiera" alt="App SaaS Financiera" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Dashboard Financiero SaaS</h3>
+                            <p class="text-sm accent-text mb-3">Diseño de Producto, Arquitectura Cloud</p>
+                            <p class="text-gray-400">Panel de control intuitivo para la gestión de activos y análisis de datos en tiempo real.</p>
+                        </div>
+                    </div>
+                    <!-- Proyecto 3 -->
+                    <div data-aos="fade-up" data-aos-delay="300" class="rounded-xl overflow-hidden shadow-2xl bg-[#1a202c] group cursor-pointer border border-gray-700 hover:border-blue-500 transition duration-300">
+                        <img src="https://placehold.co/600x400/1f2937/ffffff?text=Landing+Page+Servicios" alt="Landing Page Servicios Profesionales" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Web de Servicios Legales</h3>
+                            <p class="text-sm accent-text mb-3">Optimización SEO, Contenido Estratégico</p>
+                            <p class="text-gray-400">Web corporativa de alta conversión, optimizada para móviles y velocidad de carga.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Testimonios -->
+        <section id="testimonios" class="section-padding bg-[#1a202c]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 data-aos="fade-up" class="text-4xl md:text-5xl font-bold text-center mb-4">Lo que Dicen Nuestros Clientes</h2>
+                <p data-aos="fade-up" data-aos-delay="100" class="text-xl text-gray-400 text-center mb-16 max-w-2xl mx-auto">
+                    Nuestra mejor carta de presentación es la satisfacción de quienes confían en Nova Studio.
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Testimonio 1 -->
+                    <div data-aos="fade-right" class="bg-[#0d111c] p-6 rounded-xl shadow-2xl border-l-4 border-blue-500">
+                        <p class="text-gray-300 italic mb-4">"El diseño que Nova Studio creó para nosotros superó todas las expectativas. Es moderno, rápido y la tasa de conversión se duplicó."</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-gray-600 mr-3"></div>
+                            <div>
+                                <p class="font-semibold text-white">Adriana López</p>
+                                <p class="text-sm text-gray-400">CEO, Tech Innova</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonio 2 -->
+                    <div data-aos="fade-up" data-aos-delay="100" class="bg-[#0d111c] p-6 rounded-xl shadow-2xl border-l-4 border-blue-500">
+                        <p class="text-gray-300 italic mb-4">"Su enfoque en la experiencia del usuario transformó nuestro proyecto. Trabajar con ellos fue un proceso fluido y profesional."</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-gray-600 mr-3"></div>
+                            <div>
+                                <p class="font-semibold text-white">Carlos Rivera</p>
+                                <p class="text-sm text-gray-400">Fundador, Global Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonio 3 -->
+                    <div data-aos="fade-left" data-aos-delay="200" class="bg-[#0d111c] p-6 rounded-xl shadow-2xl border-l-4 border-blue-500">
+                        <p class="text-gray-300 italic mb-4">"No solo entregan código de calidad, sino que su visión de diseño es de clase mundial. Totalmente recomendados para cualquier proyecto serio."</p>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 rounded-full bg-gray-600 mr-3"></div>
+                            <div>
+                                <p class="font-semibold text-white">Sofía Vargas</p>
+                                <p class="text-sm text-gray-400">Directora de Marketing, Alpha Corp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 5: Contacto (Formulario) -->
+        <section id="contacto" class="section-padding">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 data-aos="fade-up" class="text-4xl md:text-5xl font-bold text-center mb-4">Comienza tu Próximo Proyecto</h2>
+                <p data-aos="fade-up" data-aos-delay="100" class="text-xl text-gray-400 text-center mb-12">
+                    Cuéntanos tu idea. Nuestro equipo se pondrá en contacto contigo en menos de 24 horas.
+                </p>
+
+                <!-- Formulario de Contacto -->
+                <form id="contact-form" data-aos="fade-up" data-aos-delay="200" class="bg-[#1a202c] p-8 md:p-12 rounded-xl shadow-2xl border border-gray-700">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-white placeholder-gray-500" placeholder="Tu Nombre">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Correo Electrónico</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-white placeholder-gray-500" placeholder="tu.correo@ejemplo.com">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Mensaje o Detalles del Proyecto</label>
+                        <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:ring-blue-500 focus:border-blue-500 text-white placeholder-gray-500" placeholder="Me gustaría desarrollar..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-3 bg-blue-600 text-white font-semibold text-lg rounded-lg shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-[1.01]">
+                        Enviar Solicitud
+                    </button>
+
+                    <!-- Contenedor para mensajes del formulario -->
+                    <div id="form-message" class="mt-4 p-4 rounded-lg hidden" role="alert"></div>
+                </form>
+                
+                <p class="text-center text-sm text-gray-500 mt-6">
+                    Nota: Para el envío real del correo electrónico se requiere un servicio backend (como Laravel) o un servicio de terceros (como EmailJS). Este formulario está configurado con validación y manejo de éxito/error en el lado del cliente.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black/90 py-10 text-center text-gray-400">
+        <a href="#inicio" class="text-2xl font-extrabold text-white mb-4 block">Marvo <span class="accent-text">Studio</span></a>
+        <p class="text-sm">&copy; 2025 Marvo Studio. Todos los derechos reservados.</p>
+        <div class="mt-4 space-x-4 text-sm">
+            <a href="#" class="hover:text-blue-500">Política de Privacidad</a>
+            <a href="#" class="hover:text-blue-500">Términos de Servicio</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
